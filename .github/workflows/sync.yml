@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # always start from the newest commit, even on a re-run
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,5 +31,18 @@ jobs:
         run: |
           git config user.name "krillion-bot"
           git config user.email "krillion-bot@users.noreply.github.com"
-          git add data.json
-          git diff --cached --quiet || (git commit -m "Update Krillion scores" && git push)
+          cp data.json /tmp/data.json
+          # sync.py always rebuilds the full history from Slack, so the fresh file
+          # is safe to lay on top of whatever is newest on main. Retry if another
+          # commit lands in between.
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            cp /tmp/data.json data.json
+            git add data.json
+            if git diff --cached --quiet; then echo "No changes to commit."; exit 0; fi
+            git commit -q -m "Update Krillion scores"
+            if git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            echo "Push rejected, retrying ($attempt)..."; sleep 5
+          done
+          exit 1
