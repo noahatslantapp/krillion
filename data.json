@@ -1,10 +1,76 @@
 {
- "updated": "2026-12-01T19:13:51+00:00",
+ "updated": "2026-12-02T21:24:18+00:00",
  "puzzles": [
+  {
+   "num": 140,
+   "date": "2026-12-02",
+   "scores": [
+    {
+     "name": "MURP",
+     "score": 495,
+     "tiles": "SSSSLLL"
+    },
+    {
+     "name": "Mckade Adams",
+     "score": 340,
+     "tiles": "SSSFSBS"
+    },
+    {
+     "name": "Emma Walton",
+     "score": 340,
+     "tiles": "SSSSFSB"
+    },
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 330,
+     "tiles": "LLFFSFB"
+    },
+    {
+     "name": "Thomas Clawson",
+     "score": 330,
+     "tiles": "SSSFSFF"
+    },
+    {
+     "name": "Johnny Richards",
+     "score": 310,
+     "tiles": "SBSFSSF"
+    },
+    {
+     "name": "Noah Hankin",
+     "score": 310,
+     "tiles": "SSFFSBS"
+    },
+    {
+     "name": "Haley Brown",
+     "score": 300,
+     "tiles": "FFLFFLB"
+    },
+    {
+     "name": "John Sandberg",
+     "score": 300,
+     "tiles": "SXSSSFF"
+    },
+    {
+     "name": "Jeff",
+     "score": 285,
+     "tiles": "LBFSSBF"
+    },
+    {
+     "name": "Carly Brecht",
+     "score": 190,
+     "tiles": "SBFBSBB"
+    }
+   ]
+  },
   {
    "num": 139,
    "date": "2026-12-01",
    "scores": [
+    {
+     "name": "John Sandberg",
+     "score": 380,
+     "tiles": "LLFFSFS"
+    },
     {
      "name": "Noah Hankin",
      "score": 355,
