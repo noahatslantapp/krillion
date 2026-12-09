@@ -1,14 +1,29 @@
 {
- "updated": "2026-12-08T17:05:59+00:00",
+ "updated": "2026-12-09T02:31:59+00:00",
  "puzzles": [
   {
    "num": 146,
    "date": "2026-12-08",
    "scores": [
     {
+     "name": "Mitch",
+     "score": 420,
+     "tiles": "LLBSSSS"
+    },
+    {
      "name": "Jonathan Farnsworth",
      "score": 410,
      "tiles": "LSFSSFL"
+    },
+    {
+     "name": "Emma Walton",
+     "score": 385,
+     "tiles": "SSFSSFL"
+    },
+    {
+     "name": "Carly Brecht",
+     "score": 365,
+     "tiles": "FSSBSSL"
     },
     {
      "name": "Thomas Clawson",
@@ -29,6 +44,16 @@
      "name": "Mckade Adams",
      "score": 330,
      "tiles": "SFFBLFL"
+    },
+    {
+     "name": "Noah Hankin",
+     "score": 310,
+     "tiles": "FSBSSFS"
+    },
+    {
+     "name": "Jeff",
+     "score": 300,
+     "tiles": "FSFXSSS"
     }
    ]
   },
