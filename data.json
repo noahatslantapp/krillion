@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T04:34:34+00:00",
+ "updated": "2026-12-12T20:02:19+00:00",
  "puzzles": [
+  {
+   "num": 150,
+   "date": "2026-12-12",
+   "scores": [
+    {
+     "name": "Johnny Richards",
+     "score": 325,
+     "tiles": "FFSSFFL"
+    }
+   ]
+  },
   {
    "num": 149,
    "date": "2026-12-11",
