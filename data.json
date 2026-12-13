@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-12T20:02:19+00:00",
+ "updated": "2026-12-13T08:29:26+00:00",
  "puzzles": [
   {
    "num": 150,
    "date": "2026-12-12",
    "scores": [
+    {
+     "name": "John Sandberg",
+     "score": 465,
+     "tiles": "SSSLLFL"
+    },
     {
      "name": "Johnny Richards",
      "score": 325,
