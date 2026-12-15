@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-14T13:54:59+00:00",
+ "updated": "2026-12-15T11:20:51+00:00",
  "puzzles": [
+  {
+   "num": 152,
+   "date": "2026-12-14",
+   "scores": [
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 420,
+     "tiles": "SLLBSSS"
+    },
+    {
+     "name": "U062ZL2MZKR",
+     "score": 415,
+     "tiles": "LSSSSSF"
+    },
+    {
+     "name": "Jeff",
+     "score": 415,
+     "tiles": "SSFLSSS"
+    },
+    {
+     "name": "Johnny Richards",
+     "score": 415,
+     "tiles": "SLSSSSF"
+    },
+    {
+     "name": "Emma Walton",
+     "score": 385,
+     "tiles": "SSLSSFF"
+    },
+    {
+     "name": "Mckade Adams",
+     "score": 385,
+     "tiles": "SSSFSFL"
+    },
+    {
+     "name": "Noah Hankin",
+     "score": 355,
+     "tiles": "SFSFLSF"
+    },
+    {
+     "name": "Haley Brown",
+     "score": 330,
+     "tiles": "SSFSSSX"
+    },
+    {
+     "name": "Thomas Clawson",
+     "score": 325,
+     "tiles": "SFFLSXS"
+    },
+    {
+     "name": "John Sandberg",
+     "score": 315,
+     "tiles": "BFSBSLS"
+    },
+    {
+     "name": "MURP",
+     "score": 305,
+     "tiles": "LBSFSFF"
+    }
+   ]
+  },
   {
    "num": 151,
    "date": "2026-12-13",
