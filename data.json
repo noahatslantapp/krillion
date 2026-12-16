@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-16T05:06:07+00:00",
+ "updated": "2026-12-16T22:59:56+00:00",
  "puzzles": [
+  {
+   "num": 154,
+   "date": "2026-12-16",
+   "scores": [
+    {
+     "name": "MURP",
+     "score": 455,
+     "tiles": "STSSFSL"
+    },
+    {
+     "name": "John Sandberg",
+     "score": 370,
+     "tiles": "LBBLSSS"
+    },
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 330,
+     "tiles": "SSFSSFF"
+    },
+    {
+     "name": "Johnny Richards",
+     "score": 325,
+     "tiles": "SXSFSLF"
+    },
+    {
+     "name": "Haley Brown",
+     "score": 280,
+     "tiles": "FSBSXSS"
+    },
+    {
+     "name": "Jeff",
+     "score": 275,
+     "tiles": "SXFBLFS"
+    },
+    {
+     "name": "Thomas Clawson",
+     "score": 220,
+     "tiles": "SFFBFFF"
+    }
+   ]
+  },
   {
    "num": 153,
    "date": "2026-12-15",
