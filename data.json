@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:51:30+00:00",
+ "updated": "2026-12-18T23:57:04+00:00",
  "puzzles": [
   {
    "num": 156,
@@ -19,6 +19,11 @@
      "name": "Jeff",
      "score": 360,
      "tiles": "SFSSSSF"
+    },
+    {
+     "name": "John Sandberg",
+     "score": 360,
+     "tiles": "FSSSSSF"
     },
     {
      "name": "Johnny Richards",
