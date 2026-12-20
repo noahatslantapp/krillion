@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T23:57:04+00:00",
+ "updated": "2026-12-20T07:01:20+00:00",
  "puzzles": [
+  {
+   "num": 157,
+   "date": "2026-12-19",
+   "scores": [
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 385,
+     "tiles": "SFSSSFL"
+    }
+   ]
+  },
   {
    "num": 156,
    "date": "2026-12-18",
