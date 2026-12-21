@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T20:48:40+00:00",
+ "updated": "2026-12-21T21:43:22+00:00",
  "puzzles": [
+  {
+   "num": 159,
+   "date": "2026-12-21",
+   "scores": [
+    {
+     "name": "Johnny Richards",
+     "score": 440,
+     "tiles": "SSSFLSL"
+    },
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 440,
+     "tiles": "SFSSLLS"
+    },
+    {
+     "name": "MURP",
+     "score": 440,
+     "tiles": "SLSFLSS"
+    },
+    {
+     "name": "Mckade Adams",
+     "score": 385,
+     "tiles": "SSFSLFS"
+    },
+    {
+     "name": "Jeff",
+     "score": 360,
+     "tiles": "SSSFFSS"
+    },
+    {
+     "name": "John Sandberg",
+     "score": 325,
+     "tiles": "LSFFSSX"
+    }
+   ]
+  },
   {
    "num": 158,
    "date": "2026-12-20",
