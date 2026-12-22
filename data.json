@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:29:48+00:00",
+ "updated": "2026-12-22T22:23:24+00:00",
  "puzzles": [
   {
    "num": 160,
@@ -9,6 +9,11 @@
      "name": "Mckade Adams",
      "score": 415,
      "tiles": "SSLSSSF"
+    },
+    {
+     "name": "Mitch",
+     "score": 410,
+     "tiles": "LSSFFLS"
     },
     {
      "name": "Jeff",
@@ -24,6 +29,11 @@
      "name": "Johnny Richards",
      "score": 335,
      "tiles": "SSLFSBF"
+    },
+    {
+     "name": "Thomas Clawson",
+     "score": 330,
+     "tiles": "BLFFFLS"
     }
    ]
   },
