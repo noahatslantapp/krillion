@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-25T08:01:38+00:00",
+ "updated": "2026-12-25T15:37:57+00:00",
  "puzzles": [
   {
    "num": 163,
    "date": "2026-12-25",
    "scores": [
+    {
+     "name": "Johnny Richards",
+     "score": 520,
+     "tiles": "SLLSSLL"
+    },
     {
      "name": "Jonathan Farnsworth",
      "score": 445,
