@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-28T00:00:30+00:00",
+ "updated": "2026-12-29T00:41:20+00:00",
  "puzzles": [
+  {
+   "num": 166,
+   "date": "2026-12-28",
+   "scores": [
+    {
+     "name": "Jeff",
+     "score": 420,
+     "tiles": "LSSSSBL"
+    },
+    {
+     "name": "Johnny Richards",
+     "score": 405,
+     "tiles": "SLLFSXL"
+    },
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 280,
+     "tiles": "FSFSSBF"
+    }
+   ]
+  },
   {
    "num": 165,
    "date": "2026-12-27",
