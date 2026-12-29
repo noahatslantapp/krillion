@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-29T15:59:32+00:00",
+ "updated": "2026-12-29T22:08:39+00:00",
  "puzzles": [
   {
    "num": 167,
    "date": "2026-12-29",
    "scores": [
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 470,
+     "tiles": "SLBLLSL"
+    },
+    {
+     "name": "Mitch",
+     "score": 415,
+     "tiles": "SLFLLSB"
+    },
     {
      "name": "Jeff",
      "score": 410,
