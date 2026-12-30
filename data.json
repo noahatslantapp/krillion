@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:36:44+00:00",
+ "updated": "2026-12-30T22:56:13+00:00",
  "puzzles": [
   {
    "num": 168,
@@ -9,6 +9,16 @@
      "name": "Johnny Richards",
      "score": 465,
      "tiles": "LLSLSSF"
+    },
+    {
+     "name": "Jeff",
+     "score": 445,
+     "tiles": "LLLBSSS"
+    },
+    {
+     "name": "Jonathan Farnsworth",
+     "score": 330,
+     "tiles": "FFLBFSL"
     }
    ]
   },
